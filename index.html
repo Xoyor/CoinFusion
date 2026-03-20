@@ -5,6 +5,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://kit.fontawesome.com/cc8dc91112.js" crossorigin="anonymous"></script>
     <style>
         .navbar a {
             font-size: 13px;
@@ -68,13 +69,17 @@
                 height: 50px;
             }
         }
+
+        .arrow:hover {
+            transform: translateX(15px);
+        }
     </style>
 </head>
 
 <body class="m-0 p-0 border-box bg-[#fff]">
 
     <!-- HERO -->
-    <section class="hero w-full h-auto bg-[#000000] rounded-b-lg">
+    <section class="hero w-full h-auto bg-[#000000] rounded-b-[40px]">
         <nav class="relative flex w-full p-5 h-25 justify-center items-center">
             <div class="absolute top-8 left-10 logo text-[#5846FB] text-2xl cursor-pointer">
                 CoinFusion
@@ -130,6 +135,7 @@
             </div>
         </div>
     </section>
+
     <!-- trademark -->
     <section class="trademark flex h-screen w-full items-center justify-center p-20 ">
 
@@ -170,6 +176,64 @@
         </div>
     </section>
 
+    <!-- MORE FEATURE -->
+    <section class="more feature grid place-items-center h-screen w-full  ">
+        <div class="f-title">
+            <h1 class="text-5xl font-semibold text-center"> Stacks unleashed <br>
+                Bitcoin</h1>
+        </div>
+        <div class="featuer-card  flex gap-10 pt-15 pr-15 pl-15 pb-5">
+            <div class="feature-card bg-[#F0F0F0] w-80 h-100 p-5 rounded-3xl">
+                <div class="top-sec w-10 h-1/2">
+                    <img src="/Icon/icon1.png" alt="tag">
+                </div>
+                <div class="bot-sec h-1/2 grid gap-y-2">
+                    <h2 class="text-4xl">Proof of <br>
+                        transfer</h2>
+                    <p class="text-xs">The consensus mechanism that <br>
+                        connects stacks and bitcoin.</p>
+                    <a
+                        class=" cursor-pointer text-[11px] text-[#5846fb] duration-250 ease-in-out  hover:-translate-y-1 hover:text-shadow-lg/10 ">Learn
+                        more
+                    </a>
+                </div>
+            </div>
+            <div class="feature-card bg-[#F0F0F0] w-80 h-100 p-5 rounded-3xl">
+                <div class="top-sec w-10 h-1/2">
+                    <img src="/Icon/icon2.png" alt="tag">
+                </div>
+                <div class="bot-sec h-1/2 grid gap-y-2">
+                    <h2 class="text-4xl">Bitcoin to <br>
+                        NFTs</h2>
+                    <p class="text-xs">NFTs is secured by bitcoin by exploding <br>
+                        on the network</p>
+                    <a
+                        class=" cursor-pointer text-[11px] text-[#5846fb] duration-250 ease-in-out  hover:-translate-y-1 hover:text-shadow-lg/10 ">Learn
+                        more
+                    </a>
+                </div>
+            </div>
+            <div class="feature-card bg-[#F0F0F0] w-80 h-100 p-5 rounded-3xl">
+                <div class="top-sec w-10 h-1/2">
+                    <img src="/Icon/icon3.png" alt="tag">
+                </div>
+                <div class="bot-sec h-1/2 grid gap-y-2">
+                    <h2 class="text-4xl">Bitcoin to <br>
+                        DeFi</h2>
+                    <p class="text-xs">Stacks bring DeFi to bitcoin, unlocking <br>
+                        over $2 trillion in capital.</p>
+                    <a
+                        class=" cursor-pointer text-[11px] text-[#5846fb] duration-250 ease-in-out  hover:-translate-y-1 hover:text-shadow-lg/10 ">Learn
+                        more
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="see-more pb-15 underline underline-offset-2 text-[#000] duration-200 ease hover:underline-offset-4">
+            <a href="#">See
+                all features</a>
+        </div>
+    </section>
 </body>
 
 </html>
